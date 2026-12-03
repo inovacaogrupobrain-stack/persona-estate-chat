@@ -169,8 +169,9 @@ public/persona-md/         ← fichas markdown completas servidas estaticamente
   Milena Sampaio, Nicácia Barreto, Lucas Pedreira, Phillip Viana, Erick Tourinho (3 ALTO, 2 MÉDIO, 1 BAIXO).
   Fichas em `public/persona-md/salvador_horto/`, prompts em `src/lib/persona-prompts/<nome>_<sobrenome>.txt`.
   Erick é adaptado de uma entrevista de outro produto (QPC); reações a este book estão marcadas (D) na ficha.
-  Diagnóstico, nomes de celebridades e termo pejorativo das transcrições ficaram fora. Avatares são SVGs
-  provisórios com iniciais. Sem `LOVABLE_API_KEY` local, a validação foi estática + entrevistas simuladas.
+  Diagnóstico, nomes de celebridades e termo pejorativo das transcrições ficaram fora. Retratos gerados por IA
+  a partir das fichas (JPG 1024 px em `src/assets/`, commitados direto por decisão do Lucas, sem
+  ponteiro `.asset.json`). Sem `LOVABLE_API_KEY` local, a validação foi estática + entrevistas simuladas.
 - `vitoria-mivita` (2026-11-18): 2 personas do Mivita, vertical resort living frente-mar na Av. Dante
   Michelini, Jardim Camburi, Vitória/ES (Arethuza Linhares, Vitória, primeira moradia; Rafael
   Sarmento, SP, residência de apoio). Fichas em `public/persona-md/vitoria_mivita/`, prompts em

@@ -20,12 +20,12 @@ import eduardoBenevidesImg from "@/assets/persona-eduardo_benevides.jpg.asset.js
 import luanaImg from "@/assets/persona-luana.jpg.asset.json";
 import arethuzaImg from "@/assets/persona-arethuza.svg";
 import rafaelImg from "@/assets/persona-rafael.svg";
-import camilaLeaoImg from "@/assets/persona-camila_leao.svg";
-import milenaSampaioImg from "@/assets/persona-milena_sampaio.svg";
-import nicaciaBarretoImg from "@/assets/persona-nicacia_barreto.svg";
-import lucasPedreiraImg from "@/assets/persona-lucas_pedreira.svg";
-import phillipVianaImg from "@/assets/persona-phillip_viana.svg";
-import erickTourinhoImg from "@/assets/persona-erick_tourinho.svg";
+import camilaLeaoImg from "@/assets/persona-camila_leao.jpg";
+import milenaSampaioImg from "@/assets/persona-milena_sampaio.jpg";
+import nicaciaBarretoImg from "@/assets/persona-nicacia_barreto.jpg";
+import lucasPedreiraImg from "@/assets/persona-lucas_pedreira.jpg";
+import phillipVianaImg from "@/assets/persona-phillip_viana.jpg";
+import erickTourinhoImg from "@/assets/persona-erick_tourinho.jpg";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
