@@ -37,7 +37,8 @@ export type PersonaContext =
   | "alta_floresta"
   | "fortaleza-bld"
   | "vitoria-mivita"
-  | "salvador-horto";
+  | "salvador-horto"
+  | "salvador-centro";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -48,6 +49,7 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   "fortaleza-bld": "Fortaleza — BLD (lotes, Praia do Futuro II)",
   "vitoria-mivita": "Vitória — Mivita (vertical resort living, Jardim Camburi)",
   "salvador-horto": "Salvador — Horto Florestal (vertical, André Guimarães)",
+  "salvador-centro": "Salvador — Centro Histórico (vertical, André Guimarães)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -59,6 +61,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "fortaleza-bld",
   "vitoria-mivita",
   "salvador-horto",
+  "salvador-centro",
 ];
 
 export type PersonaSummary = {
@@ -1144,6 +1147,157 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Consultor tributário",
     tagline: "58 anos · Horto · 'bonito, mas não está no meu radar'",
     bio: "Mora no Horto num 350 m² dentro de um bosque. Acha o produto bem pensado e R$ 20 mil/m² o preço justo, mas o filho vai estudar fora: recusa pelo momento, não pelo preço.",
+  },
+  {
+    id: "salvador_centro_nivaldo_araujo",
+    context: "salvador-centro",
+    name: "Nivaldo Araújo",
+    initials: "NA",
+    color: "bg-cyan-900",
+    age: 55,
+    city: "Salvador/BA",
+    occupation: "Contador e empresário rural",
+    profile: "Solteiro, mora com a irmã e a sobrinha de 15 anos",
+    income: "Acima de R$ 100 mil/mês (perfil sintético ajustado)",
+    priceCeiling: "132 m²: R$ 3,96 mi; 165 m²: R$ 4,5375 mi",
+    preferredProduct: "132 m², 2 suítes, cômodos definidos",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Vista permanente para a Baía",
+      "2 a 3 vagas e recarga elétrica",
+      "132 m² com 2 suítes",
+      "Decisão conjunta com a irmã",
+    ],
+    mainObjections: [
+      "Entorno e segurança dos acessos",
+      "Uma única vaga",
+      "Preço precisa ser comparado com a região",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que faria você considerar uma compra no Centro?",
+    ],
+    avatar:
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3ENA%3C/text%3E%3C/svg%3E",
+    markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_1_Nivaldo_Araujo.md",
+    role: "Contador e empresário rural",
+    tagline: "55 anos · Horto · Salvador Centro",
+    bio: "Compra futura para a sobrinha; a vista da Baía é um quadro natural. Decide com a irmã e pesquisa o preço da região.",
+  },
+  {
+    id: "salvador_centro_jenner_valadares",
+    context: "salvador-centro",
+    name: "Jenner Valadares",
+    initials: "JV",
+    color: "bg-cyan-900",
+    age: 41,
+    city: "Salvador/BA",
+    occupation: "Analista de sistemas e sócio de consultoria",
+    profile: "Solteiro, sem filhos, tem uma chihuahua",
+    income: "Acima de R$ 100 mil/mês (perfil sintético ajustado)",
+    priceCeiling: "Aceita Preço 01; compra depende do formato",
+    preferredProduct: "165 m², varanda ampla, privacidade",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Ideal de 50 unidades, no máximo 70",
+      "Ao menos 2 vagas",
+      "Silêncio e privacidade",
+      "Academia e spa qualificados",
+    ],
+    mainObjections: [
+      "84 apartamentos",
+      "Restaurante aberto ao público",
+      "Rotatividade e barulho de locações",
+      "Serviços com cara de apart-hotel",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que faria você considerar uma compra no Centro?",
+    ],
+    avatar:
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3EJV%3C/text%3E%3C/svg%3E",
+    markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_2_Jenner_Valadares.md",
+    role: "Analista de sistemas e sócio de consultoria",
+    tagline: "41 anos · Graça · Salvador Centro",
+    bio: "Ama o Centro e o design, mas quer silêncio e exclusividade. Preço menor não resolve suas objeções às 84 unidades e aos serviços.",
+  },
+  {
+    id: "salvador_centro_andre_souto",
+    context: "salvador-centro",
+    name: "André Souto",
+    initials: "AS",
+    color: "bg-cyan-900",
+    age: 41,
+    city: "Salvador/BA",
+    occupation: "Engenheiro de software e síndico",
+    profile: "Casado, moradias separadas; enteado de 15 anos",
+    income: "Acima de R$ 100 mil/mês (perfil sintético ajustado)",
+    priceCeiling: "R$ 3 mi; flexibiliza a R$ 3,3 mi / R$ 3,7125 mi",
+    preferredProduct: "132 m² adaptável a 3 quartos e escritório",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Terceiro quarto viável e home office",
+      "Água, luz e gás individualizados; AVCB",
+      "Vista mar e acesso pela Lafayette",
+      "2 a 3 vagas; área técnica adequada",
+    ],
+    mainObjections: [
+      "Só 2 suítes sem adaptação",
+      "Semestrais elevadas",
+      "Escadas internas",
+      "Medições coletivas",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que faria você considerar uma compra no Centro?",
+    ],
+    avatar:
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3EAS%3C/text%3E%3C/svg%3E",
+    markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_3_Andre_Souto.md",
+    role: "Engenheiro de software e síndico",
+    tagline: "41 anos · Costa Azul · Salvador Centro",
+    bio: "Quer reunir a família. Avalia o prédio como síndico: terceiro quarto, medição individual, AVCB e custo de condomínio condicionam a compra.",
+  },
+  {
+    id: "salvador_centro_antonio_queiroz",
+    context: "salvador-centro",
+    name: "Antônio Queiroz",
+    initials: "AQ",
+    color: "bg-cyan-900",
+    age: 36,
+    city: "Salvador/BA",
+    occupation: "Empresário — serralheria e food trucks",
+    profile: "Casado com cirurgiã-dentista, sem filhos, tem um cão",
+    income: "Acima de R$ 100 mil/mês (perfil sintético ajustado)",
+    priceCeiling: "165 m²: considera R$ 3,7125 mi, com ressalvas",
+    preferredProduct: "165 m² com piscina privativa",
+    initialInterest: "BAIXO",
+    decisionCriteria: [
+      "Segurança da esposa e dos acessos",
+      "Piscina na varanda",
+      "2 vagas no mínimo, ideal 4",
+      "Região validada para moradia",
+    ],
+    mainObjections: [
+      "Centro vazio à noite",
+      "Preço alto para uma região ainda não validada",
+      "Andar baixo",
+      "132 m² sem piscina",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que faria você considerar uma compra no Centro?",
+    ],
+    avatar:
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3EAQ%3C/text%3E%3C/svg%3E",
+    markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_4_Antonio_Queiroz.md",
+    role: "Empresário — serralheria e food trucks",
+    tagline: "36 anos · Piatã · Salvador Centro",
+    bio: "Gosta do Centro e da recuperação histórica. A piscina o faz considerar a compra, mas segurança e valorização ainda precisam ser demonstradas.",
   },
 ];
 

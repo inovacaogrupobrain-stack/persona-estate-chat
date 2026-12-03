@@ -7,21 +7,25 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { PERSONA_CITIES, PERSONAS } from "@/lib/personas";
+import { CONTEXT_LABELS, CONTEXT_ORDER, PERSONA_CITIES, PERSONAS } from "@/lib/personas";
 
 const ALL_CITIES = "Todas as cidades";
 
-type PersonasSearch = { city?: string };
+type PersonasSearch = { city?: string; context?: string };
 
 export const Route = createFileRoute("/personas")({
   validateSearch: (search: Record<string, unknown>): PersonasSearch => ({
     city: typeof search.city === "string" ? search.city : undefined,
+    context: typeof search.context === "string" ? search.context : undefined,
   }),
   head: () => ({
     meta: [
       { title: "Personas Sintéticas · BRAIN Qualitativa" },
       { property: "og:title", content: "Personas Sintéticas · BRAIN Qualitativa" },
-      { property: "og:description", content: "Personas do mercado imobiliário modeladas a partir de entrevistas qualitativas." },
+      {
+        property: "og:description",
+        content: "Personas do mercado imobiliário modeladas a partir de entrevistas qualitativas.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       {
@@ -35,16 +39,23 @@ export const Route = createFileRoute("/personas")({
 });
 
 function PersonasPage() {
-  const { city } = Route.useSearch();
+  const { city, context } = Route.useSearch();
   const navigate = useNavigate({ from: "/personas" });
   const selectedCity = PERSONA_CITIES.includes(city ?? "") ? city : undefined;
-  const visiblePersonas = selectedCity
+  const fromCity = selectedCity
     ? PERSONAS.filter((persona) => persona.city === selectedCity)
     : PERSONAS;
+  const availableContexts = CONTEXT_ORDER.filter((value) =>
+    fromCity.some((persona) => persona.context === value),
+  );
+  const selectedContext = availableContexts.find((value) => value === context);
+  const visiblePersonas = selectedContext
+    ? fromCity.filter((persona) => persona.context === selectedContext)
+    : fromCity;
 
   function selectCity(nextCity?: string) {
     void navigate({
-      search: (previous) => ({ ...previous, city: nextCity }),
+      search: (previous) => ({ ...previous, city: nextCity, context: undefined }),
       replace: true,
     });
   }
@@ -88,6 +99,30 @@ function PersonasPage() {
         </DropdownMenu>
       </header>
 
+      <label className="flex flex-col gap-2 text-sm font-medium sm:max-w-xl">
+        Projeto
+        <select
+          className="rounded-md border border-input bg-background px-3 py-2 text-foreground"
+          value={selectedContext ?? ""}
+          onChange={(event) => {
+            const nextContext = event.target.value || undefined;
+            void navigate({
+              search: (previous) => ({ ...previous, context: nextContext }),
+              replace: true,
+            });
+          }}
+        >
+          <option value="">Todos os projetos</option>
+          <optgroup label={selectedCity ?? "Projetos por contexto"}>
+            {availableContexts.map((value) => (
+              <option key={value} value={value}>
+                {CONTEXT_LABELS[value]}
+              </option>
+            ))}
+          </optgroup>
+        </select>
+      </label>
+
       <p className="text-sm text-muted-foreground" aria-live="polite">
         {visiblePersonas.length}{" "}
         {visiblePersonas.length === 1 ? "perfil encontrado" : "perfis encontrados"}
@@ -115,7 +150,9 @@ function PersonasPage() {
               params={{ personaId: p.id }}
               className="group flex flex-col overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
-              <div className={`relative bg-muted ${p.context === "fortaleza-bld" ? "aspect-[4/3]" : "h-44"}`}>
+              <div
+                className={`relative bg-muted ${p.context === "fortaleza-bld" ? "aspect-[4/3]" : "h-44"}`}
+              >
                 <img
                   src={p.avatar}
                   alt={p.name}
@@ -127,6 +164,7 @@ function PersonasPage() {
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <h2 className="font-heading text-base font-semibold text-foreground">{p.name}</h2>
+                <p className="mt-1 text-xs text-muted-foreground">{CONTEXT_LABELS[p.context]}</p>
                 <p className="mt-1 text-xs font-medium text-primary">{p.role}</p>
                 <p className="mt-1 text-xs text-muted-foreground">{p.tagline}</p>
                 <p className="mt-3 line-clamp-3 text-sm leading-5 text-muted-foreground">{p.bio}</p>
