@@ -27,6 +27,11 @@ import lucasPedreiraPrompt from "./persona-prompts/lucas_pedreira.txt?raw";
 import phillipVianaPrompt from "./persona-prompts/phillip_viana.txt?raw";
 import erickTourinhoPrompt from "./persona-prompts/erick_tourinho.txt?raw";
 
+import centro1Prompt from "./persona-prompts/salvador_centro_1_nivaldo_araujo.txt?raw";
+import centro2Prompt from "./persona-prompts/salvador_centro_2_jenner_valadares.txt?raw";
+import centro3Prompt from "./persona-prompts/salvador_centro_3_andre_souto.txt?raw";
+import centro4Prompt from "./persona-prompts/salvador_centro_4_antonio_queiroz.txt?raw";
+
 const PROMPTS: Record<string, string> = {
   renato: renatoPrompt,
   claudia: claudiaPrompt,
@@ -56,6 +61,10 @@ const PROMPTS: Record<string, string> = {
   lucas_pedreira: lucasPedreiraPrompt,
   phillip_viana: phillipVianaPrompt,
   erick_tourinho: erickTourinhoPrompt,
+  salvador_centro_nivaldo_araujo: centro1Prompt,
+  salvador_centro_jenner_valadares: centro2Prompt,
+  salvador_centro_andre_souto: centro3Prompt,
+  salvador_centro_antonio_queiroz: centro4Prompt,
 };
 
 export function getSystemPrompt(personaId: string, forcedInterest?: string | null): string {
