@@ -891,6 +891,14 @@ function ChatPage() {
             </p>
           )}
 
+          {persona.context === "salvador-horto" && (
+            <p className="text-xs text-muted-foreground">
+              <span className="font-medium text-foreground">Empreendimento:</span> Grupo André
+              Guimarães · Vertical Triple A, 3 torres, um por andar · Rua Waldemar Falcão, Horto
+              Florestal · Salvador/BA
+            </p>
+          )}
+
           {/* Interest manual override */}
           <div className="rounded-xl border border-border p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">

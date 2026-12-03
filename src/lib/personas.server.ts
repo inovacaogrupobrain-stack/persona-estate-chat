@@ -20,6 +20,12 @@ import eduardoBenevidesPrompt from "./persona-prompts/eduardo_benevides.txt?raw"
 import luanaVasconcelosPrompt from "./persona-prompts/luana_vasconcelos.txt?raw";
 import arethuzaLinharesPrompt from "./persona-prompts/arethuza_linhares.txt?raw";
 import rafaelSarmentoPrompt from "./persona-prompts/rafael_sarmento.txt?raw";
+import camilaLeaoPrompt from "./persona-prompts/camila_leao.txt?raw";
+import milenaSampaioPrompt from "./persona-prompts/milena_sampaio.txt?raw";
+import nicaciaBarretoPrompt from "./persona-prompts/nicacia_barreto.txt?raw";
+import lucasPedreiraPrompt from "./persona-prompts/lucas_pedreira.txt?raw";
+import phillipVianaPrompt from "./persona-prompts/phillip_viana.txt?raw";
+import erickTourinhoPrompt from "./persona-prompts/erick_tourinho.txt?raw";
 
 const PROMPTS: Record<string, string> = {
   renato: renatoPrompt,
@@ -44,6 +50,12 @@ const PROMPTS: Record<string, string> = {
   luana_vasconcelos: luanaVasconcelosPrompt,
   arethuza_linhares: arethuzaLinharesPrompt,
   rafael_sarmento: rafaelSarmentoPrompt,
+  camila_leao: camilaLeaoPrompt,
+  milena_sampaio: milenaSampaioPrompt,
+  nicacia_barreto: nicaciaBarretoPrompt,
+  lucas_pedreira: lucasPedreiraPrompt,
+  phillip_viana: phillipVianaPrompt,
+  erick_tourinho: erickTourinhoPrompt,
 };
 
 export function getSystemPrompt(personaId: string, forcedInterest?: string | null): string {

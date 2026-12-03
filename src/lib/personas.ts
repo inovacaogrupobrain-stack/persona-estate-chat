@@ -20,6 +20,12 @@ import eduardoBenevidesImg from "@/assets/persona-eduardo_benevides.jpg.asset.js
 import luanaImg from "@/assets/persona-luana.jpg.asset.json";
 import arethuzaImg from "@/assets/persona-arethuza.svg";
 import rafaelImg from "@/assets/persona-rafael.svg";
+import camilaLeaoImg from "@/assets/persona-camila_leao.svg";
+import milenaSampaioImg from "@/assets/persona-milena_sampaio.svg";
+import nicaciaBarretoImg from "@/assets/persona-nicacia_barreto.svg";
+import lucasPedreiraImg from "@/assets/persona-lucas_pedreira.svg";
+import phillipVianaImg from "@/assets/persona-phillip_viana.svg";
+import erickTourinhoImg from "@/assets/persona-erick_tourinho.svg";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -30,7 +36,8 @@ export type PersonaContext =
   | "campo_alegre"
   | "alta_floresta"
   | "fortaleza-bld"
-  | "vitoria-mivita";
+  | "vitoria-mivita"
+  | "salvador-horto";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -40,6 +47,7 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   alta_floresta: "Grupo Almeida Prado — Alta Floresta/MT",
   "fortaleza-bld": "Fortaleza — BLD (lotes, Praia do Futuro II)",
   "vitoria-mivita": "Vitória — Mivita (vertical resort living, Jardim Camburi)",
+  "salvador-horto": "Salvador — Horto Florestal (vertical, André Guimarães)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -50,6 +58,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "alta_floresta",
   "fortaleza-bld",
   "vitoria-mivita",
+  "salvador-horto",
 ];
 
 export type PersonaSummary = {
@@ -909,6 +918,232 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Sócio — Tecnologia para arquitetura",
     tagline: "36 anos · São Paulo/SP · residência de apoio em Vitória",
     bio: "Paulistano, sócio de empresa com sede em Vitória. Adora o mall e a vista, mas critica o caminho até o apartamento e o 'resort sem serviço'. A R$ 5,46 mi com sinal de 15% 'fica interessante'.",
+  },
+  {
+    id: "camila_leao",
+    context: "salvador-horto",
+    name: "Camila Leão",
+    initials: "CL",
+    color: "bg-rose-700",
+    age: 37,
+    city: "Salvador/BA",
+    occupation: "Empresária — E-commerce de moda feminina",
+    profile: "Casada, 1 filho (11) + 3 enteados; Caminho das Árvores",
+    income: "> R$ 100k/mês",
+    priceCeiling: "~R$ 7 mi (365 m²) · R$ 7,5 mi (300 m²)",
+    preferredProduct: "365 m² com 5 suítes (2ª: 300 m²)",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "5 suítes sem reforma e sem suíte pequena",
+      "Quadra de tênis (ela) e squash (o marido)",
+      "Quadras cobertas: 'choveu, acabou tudo'",
+      "Ronda/delivery até a porta",
+      "Isolamento acústico e pé direito ampliado",
+    ],
+    mainObjections: [
+      "R$ 9,1 mi na 365 m²: 'vira 10 milhões' para o marido",
+      "Horto mais deserto e longe das escolas",
+      "Condomínio acima de R$ 4 mil",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Quais áreas de lazer não podem faltar para vocês?",
+      "Como o seu marido avaliaria esse valor?",
+    ],
+    avatar: camilaLeaoImg,
+    markdownPath: "/persona-md/salvador_horto/Persona_Salvador_1_Camila_Leao.md",
+    role: "Empresária — E-commerce",
+    tagline: "37 anos · Caminho das Árvores · quer 5 suítes e squash",
+    bio: "Empresária casada com dono de lojas de móveis. Amou a planta de 365 m² e as quadras cobertas; a 300 m² por R$ 7,5 mi 'o marido investiria', mas 9 milhões 'vira 10'.",
+  },
+  {
+    id: "milena_sampaio",
+    context: "salvador-horto",
+    name: "Milena Sampaio",
+    initials: "MS",
+    color: "bg-violet-700",
+    age: 45,
+    city: "Salvador/BA",
+    occupation: "Advogada criminalista — sócia do marido",
+    profile: "Casada, 3 filhos (18, 17, 10); Alphaville 1/Paralela",
+    income: "> R$ 100k/mês",
+    priceCeiling: "R$ 6 mi (300 m²) — 'morre em 7'",
+    preferredProduct: "300 m² com 5 suítes (uma vira gabinete)",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "A unidade vem antes do lazer",
+      "Cozinha e área de serviço de verdade",
+      "Várias saídas (contra a Paralela)",
+      "SPA, sauna, quadra de futebol, festa infantil",
+      "Elevador privativo: 'indiscutível'",
+    ],
+    mainObjections: [
+      "R$ 7,5 e 6,75 mi: com taxas 'morre em 7'",
+      "Condomínio acima de R$ 2–3 mil",
+      "Pagar por cinema e ateliê que não usa",
+    ],
+    suggestedPrompts: [
+      "O que te faria trocar o Alphaville pelo Horto?",
+      "O que pesa mais: a unidade ou o lazer?",
+      "Como você enxerga a planta de 300 m²?",
+    ],
+    avatar: milenaSampaioImg,
+    markdownPath: "/persona-md/salvador_horto/Persona_Salvador_2_Milena_Sampaio.md",
+    role: "Advogada criminalista",
+    tagline: "45 anos · Alphaville 1 · R$ 6 mi é o justo",
+    bio: "Criminalista, sócia do marido, quer voltar 'para o lado de lá'. Quer a de 300 m² e confia na marca; acha R$ 6 mi o justo porque no fim, com as taxas, 'morre em 7'.",
+  },
+  {
+    id: "nicacia_barreto",
+    context: "salvador-horto",
+    name: "Nicácia Barreto",
+    initials: "NB",
+    color: "bg-sky-700",
+    age: 52,
+    city: "Salvador/BA",
+    occupation: "Enfermeira — Gestão",
+    profile: "Casada (cardiologista), 2 filhos (19, 8); Cidade Jardim",
+    income: "> R$ 100k/mês",
+    priceCeiling: "R$ 5 mi (recusa R$ 5,3 mi)",
+    preferredProduct: "265 m² com 4 suítes",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Uma suíte para cada filho",
+      "Perto de casa, clínica, escola e mercado",
+      "Piscina biológica e lazer de clube",
+      "Construtora de nome (hidráulica, elétrica)",
+      "Mais da metade à vista + consórcio",
+    ],
+    mainObjections: [
+      "Preço 'assustador': teto de R$ 5 mi",
+      "Lazer em excesso encarece (corta boliche, cerimonial, cinema)",
+      "Condomínio 'não vai ser menos de R$ 10 mil'",
+      "Segurança no limite com a comunidade vizinha",
+    ],
+    suggestedPrompts: [
+      "Por que vocês estão pensando em mudar?",
+      "O que você achou da localização?",
+      "O que você tiraria do lazer?",
+    ],
+    avatar: nicaciaBarretoImg,
+    markdownPath: "/persona-md/salvador_horto/Persona_Salvador_3_Nicacia_Barreto.md",
+    role: "Enfermeira gestora",
+    tagline: "52 anos · Cidade Jardim · mora do lado, teto R$ 5 mi",
+    bio: "Mora do lado do terreno e precisa de uma suíte para cada filho. Ama a localização e a piscina biológica, mas o preço 'assustou' e ela corta o lazer para chegar nos R$ 5 mi.",
+  },
+  {
+    id: "lucas_pedreira",
+    context: "salvador-horto",
+    name: "Lucas Pedreira",
+    initials: "LP",
+    color: "bg-green-700",
+    age: 41,
+    city: "Salvador/BA",
+    occupation: "Arquiteto — escritório no Horto",
+    profile: "União estável (médico), planejam 2 filhos; Horto",
+    income: "> R$ 100k/mês",
+    priceCeiling: "~R$ 4 mi (máx. R$ 15 mil/m²)",
+    preferredProduct: "265 m², 3 suítes + office (expansível)",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Layout interno e privacidade acima do lazer",
+      "Vagas soltas e vaga de visitante",
+      "Cooper no bosque, piscina biológica, recovery",
+      "Car wash e elevador delivery",
+      "Flexibilidade de layout, automação, aspiração",
+    ],
+    mainObjections: [
+      "Tudo caro: no máximo R$ 15 mil/m²",
+      "144 unidades: acessos, visitante, delivery",
+      "Acústica entre vizinhos",
+      "Vaga premium irrelevante",
+    ],
+    suggestedPrompts: [
+      "Como o Horto mudou desde que você mora aí?",
+      "O que você mudaria na planta de 265 m²?",
+      "O que te preocupa num prédio com 144 unidades?",
+    ],
+    avatar: lucasPedreiraImg,
+    markdownPath: "/persona-md/salvador_horto/Persona_Salvador_4_Lucas_Pedreira.md",
+    role: "Arquiteto",
+    tagline: "41 anos · Horto · 'amei a fachada', máx. R$ 15 mil/m²",
+    bio: "Arquiteto e morador antigo do Horto. Amou fachada, cooper e piscina biológica e já redesenhou a 265 m², mas acha toda a tabela cara: só a R$ 15 mil/m² entraria.",
+  },
+  {
+    id: "phillip_viana",
+    context: "salvador-horto",
+    name: "Phillip Viana",
+    initials: "PV",
+    color: "bg-amber-700",
+    age: 40,
+    city: "Salvador/BA",
+    occupation: "Empresário — Móveis de alto luxo e patrimoniais",
+    profile: "Solteiro, sem filhos; Barra da Pituba",
+    income: "~R$ 100k/mês (individual)",
+    priceCeiling: "R$ 22 mil/m² na planta; a R$ 20 mil paga à vista",
+    preferredProduct: "Sempre a maior: 365 m² (gostou da 420 m²)",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Vista mar (decide o final)",
+      "Espaço e cozinha grande, master com 2 banheiros",
+      "Delivery até a porta é condição",
+      "Pé direito alto e elevador de serviço maior",
+      "Qualidade de entrega num high end",
+    ],
+    mainObjections: [
+      "144 unidades: 'é muita unidade'",
+      "R$ 25 mil/m² é preço de pronto",
+      "Sem vista mar, perde valor",
+      "Trânsito no rush pesa",
+    ],
+    suggestedPrompts: [
+      "Como você enxerga o mercado de alto padrão em Salvador?",
+      "O que achou de ter 144 unidades?",
+      "E se o apartamento não tiver vista mar?",
+    ],
+    avatar: phillipVianaImg,
+    markdownPath: "/persona-md/salvador_horto/Persona_Salvador_5_Phillip_Viana.md",
+    role: "Empresário — Móveis de luxo",
+    tagline: "40 anos · Barra da Pituba · negociador, quer vista mar",
+    bio: "Lojista de móveis de luxo, solteiro, quer sempre a maior planta. A R$ 20 mil/m² 'fecha na hora, à vista', mas tudo depende de uma pergunta: 'tem vista pro mar?'",
+  },
+  {
+    id: "erick_tourinho",
+    context: "salvador-horto",
+    name: "Erick Tourinho",
+    initials: "ET",
+    color: "bg-slate-700",
+    age: 58,
+    city: "Salvador/BA",
+    occupation: "Consultor tributário — empresa própria",
+    profile: "Casado (oftalmologista), 1 filho (15); Horto",
+    income: "> R$ 100k/mês",
+    priceCeiling: "R$ 20 mil/m² é o mercado (recusa pelo momento)",
+    preferredProduct: "265 m², 'se fosse para mudar'",
+    initialInterest: "BAIXO",
+    decisionCriteria: [
+      "Upgrade só com vista mar ou acesso à praia",
+      "Estética: fluida, com vidro, sem 'caixa'",
+      "Hall exclusivo; elevador grande e climatizado",
+      "Concierge e serviços terceirizados",
+      "Construtora sólida, quem está por trás",
+    ],
+    mainObjections: [
+      "Momento de vida: o filho sai de casa em 2 anos",
+      "Trânsito da Waldemar Falcão 'insuportável'",
+      "Lazer infantil gera taxa extra; boliche desnecessário",
+      "R$ 25 mil/m² 'esticado para o Horto sem vista'",
+    ],
+    suggestedPrompts: [
+      "O que te faria sair do apartamento atual?",
+      "Como você vê o Horto hoje comparado a 2008?",
+      "E se o seu filho fosse pequeno?",
+    ],
+    avatar: erickTourinhoImg,
+    markdownPath: "/persona-md/salvador_horto/Persona_Salvador_6_Erick_Tourinho.md",
+    role: "Consultor tributário",
+    tagline: "58 anos · Horto · 'bonito, mas não está no meu radar'",
+    bio: "Mora no Horto num 350 m² dentro de um bosque. Acha o produto bem pensado e R$ 20 mil/m² o preço justo, mas o filho vai estudar fora: recusa pelo momento, não pelo preço.",
   },
 ];
 

@@ -4,7 +4,7 @@
 > análise de performance, UX e segurança do estado atual.
 > Para o histórico de etapas e o planejamento, ver [ROADMAP.md](./ROADMAP.md).
 
-Última atualização: 2026-11-18
+Última atualização: 2026-12-03
 
 ---
 
@@ -163,7 +163,14 @@ public/persona-md/         ← fichas markdown completas servidas estaticamente
 ### Contextos e troca de persona
 
 - Cada persona tem um `context` (`"plaenge"` | `"aquiraz"` | `"prudente"` | `"campo_alegre"` | `"fortaleza-bld"` |
-  `"alta_floresta"` | `"vitoria-mivita"`); o rótulo do empreendimento vem de `CONTEXT_LABELS` em `personas.ts`.
+  `"alta_floresta"` | `"vitoria-mivita"` | `"salvador-horto"`); o rótulo do empreendimento vem de `CONTEXT_LABELS` em `personas.ts`.
+- `salvador-horto` (2026-12-03): 6 personas do residencial vertical Triple A do Grupo André Guimarães na
+  Rua Waldemar Falcão, Horto Florestal, Salvador/BA (3 torres, 48 pavimentos, um por andar): Camila Leão,
+  Milena Sampaio, Nicácia Barreto, Lucas Pedreira, Phillip Viana, Erick Tourinho (3 ALTO, 2 MÉDIO, 1 BAIXO).
+  Fichas em `public/persona-md/salvador_horto/`, prompts em `src/lib/persona-prompts/<nome>_<sobrenome>.txt`.
+  Erick é adaptado de uma entrevista de outro produto (QPC); reações a este book estão marcadas (D) na ficha.
+  Diagnóstico, nomes de celebridades e termo pejorativo das transcrições ficaram fora. Avatares são SVGs
+  provisórios com iniciais. Sem `LOVABLE_API_KEY` local, a validação foi estática + entrevistas simuladas.
 - `vitoria-mivita` (2026-11-18): 2 personas do Mivita, vertical resort living frente-mar na Av. Dante
   Michelini, Jardim Camburi, Vitória/ES (Arethuza Linhares, Vitória, primeira moradia; Rafael
   Sarmento, SP, residência de apoio). Fichas em `public/persona-md/vitoria_mivita/`, prompts em
