@@ -41,7 +41,7 @@ Orçamentos e objeções não sobem automaticamente com a renda. Antônio manté
 - Metadados em `src/lib/personas.ts`; registro dos prompts em `src/lib/personas.server.ts`.
 - Galeria com filtro de projeto e identificação do contexto nos cartões, distinguindo Centro e Horto em Salvador.
 - Histórico existente por ID de persona preservado; nenhuma migração ou exclusão de conversas.
-- Avatares provisórios são monogramas SVG embutidos, não retratos. Nenhuma imagem binária ou retrato de outra persona foi adicionado. Futuros retratos devem seguir os ponteiros CDN `.jpg.asset.json`.
+- Os monogramas iniciais foram substituídos por quatro retratos fictícios gerados com a ferramenta nativa `image_gen`, salvos em `src/assets/persona-salvador_centro_<nome>.png`. O solicitante autorizou explicitamente guardar as imagens diretamente no repositório em 03/12/2026, como exceção à convenção de ponteiros CDN. Não são fotografias dos respondentes reais. Prompts completos em [SALVADOR_CENTRO_AVATARES.json](./SALVADOR_CENTRO_AVATARES.json).
 
 ## Validação
 

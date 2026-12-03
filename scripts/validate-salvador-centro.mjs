@@ -123,7 +123,11 @@ try {
     );
     assert.match(getSystemPrompt(persona.id, "BAIXO"), /nível de interesse deve ser BAIXO/);
     assert.ok(md.includes("não há evidência de nova renda coletada"));
-    assert.equal(persona.avatar.startsWith("data:image/svg+xml,"), true);
+    assert.ok(persona.avatar.includes(`persona-${persona.id}.png`));
+    const portrait = await readFile(`${root}src/assets/persona-${persona.id}.png`);
+    assert.equal(portrait.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
+    assert.ok(portrait.readUInt32BE(16) >= 1024);
+    assert.ok(portrait.readUInt32BE(20) >= 768);
   }
 
   // Mesmo ID de thread em personas diferentes nunca deve misturar mensagens.

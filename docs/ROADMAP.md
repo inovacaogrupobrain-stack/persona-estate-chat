@@ -11,6 +11,8 @@ Legenda: ✅ concluído · 🔄 em andamento · ⏳ planejado
 
 ## Etapas Realizadas ✅
 
+- ✅ **Salvador Centro — avatares (2026-12-03)** — quatro retratos fictícios gerados e conectados às personas, substituindo monogramas. PNGs salvos diretamente em `src/assets/` por preferência explícita do solicitante. Prompts e decisão de armazenamento registrados na documentação do contexto; dados e prompts de atuação preservados.
+
 - ✅ **Salvador Centro — quatro personas (2026-12-03)** — Nivaldo Araújo, Jenner Valadares, André Souto e Antônio Queiroz integrados em `salvador-centro`, com fichas e prompts próprios, filtro de projeto na galeria e renda sintética acima de R$ 100 mil conforme pedido. Fontes, ajuste de renda, monogramas provisórios e limites de validação documentados em [SALVADOR_CENTRO.md](./SALVADOR_CENTRO.md). Build, verificação de objetos e isolamento de histórico realizados; teste conversacional depende de `CLAUDE_API_KEY`.
 
 - ✅ **Fortaleza/BLD — retratos e conferência (2026-11-12)** — sete retratos fictícios fotorrealistas 1280×960 publicados como `persona-<nome>.jpg.asset.json`, imports com `.url` e SVGs provisórios removidos. Galeria `/personas` conferida com as sete personas em Fortaleza/CE; resposta real de Anderson Moreira recebida como JSON com `fala` e `interesse`, com somente a fala no balão e interesse separado na interface. Imagens validadas em 1280px e 625px sem erros de execução. IDs, contextos, prompts, fichas e fluxo de chat preservados. Verificação Git limitada às referências locais: fetch/pull não executados por restrição do ambiente; `secondary` sem referência disponível.

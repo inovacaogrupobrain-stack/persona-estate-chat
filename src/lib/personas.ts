@@ -1,3 +1,7 @@
+import nivaldoaraujoCentroImg from "@/assets/persona-salvador_centro_nivaldo_araujo.png";
+import jennervaladaresCentroImg from "@/assets/persona-salvador_centro_jenner_valadares.png";
+import andresoutoCentroImg from "@/assets/persona-salvador_centro_andre_souto.png";
+import antonioqueirozCentroImg from "@/assets/persona-salvador_centro_antonio_queiroz.png";
 import renatoImg from "@/assets/persona-renato.jpg";
 import claudiaImg from "@/assets/persona-claudia.jpg";
 import rodrigoImg from "@/assets/persona-rodrigo.jpg";
@@ -1178,8 +1182,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que faria você considerar uma compra no Centro?",
     ],
-    avatar:
-      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3ENA%3C/text%3E%3C/svg%3E",
+    avatar: nivaldoaraujoCentroImg,
     markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_1_Nivaldo_Araujo.md",
     role: "Contador e empresário rural",
     tagline: "55 anos · Horto · Salvador Centro",
@@ -1216,8 +1219,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que faria você considerar uma compra no Centro?",
     ],
-    avatar:
-      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3EJV%3C/text%3E%3C/svg%3E",
+    avatar: jennervaladaresCentroImg,
     markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_2_Jenner_Valadares.md",
     role: "Analista de sistemas e sócio de consultoria",
     tagline: "41 anos · Graça · Salvador Centro",
@@ -1254,8 +1256,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que faria você considerar uma compra no Centro?",
     ],
-    avatar:
-      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3EAS%3C/text%3E%3C/svg%3E",
+    avatar: andresoutoCentroImg,
     markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_3_Andre_Souto.md",
     role: "Engenheiro de software e síndico",
     tagline: "41 anos · Costa Azul · Salvador Centro",
@@ -1292,8 +1293,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que faria você considerar uma compra no Centro?",
     ],
-    avatar:
-      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221280%22%20height%3D%22960%22%20viewBox%3D%220%200%201280%20960%22%3E%3Crect%20width%3D%221280%22%20height%3D%22960%22%20fill%3D%22%23164e63%22/%3E%3Ctext%20x%3D%22640%22%20y%3D%22510%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%22230%22%20fill%3D%22%23ecfeff%22%3EAQ%3C/text%3E%3C/svg%3E",
+    avatar: antonioqueirozCentroImg,
     markdownPath: "/persona-md/salvador_centro/Persona_SalvadorCentro_4_Antonio_Queiroz.md",
     role: "Empresário — serralheria e food trucks",
     tagline: "36 anos · Piatã · Salvador Centro",
