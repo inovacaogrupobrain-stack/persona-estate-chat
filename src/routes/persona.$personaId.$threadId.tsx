@@ -915,6 +915,14 @@ function ChatPage() {
             </p>
           )}
 
+          {persona.context === "salvador-pituba" && (
+            <p className="text-xs text-muted-foreground">
+              <span className="font-medium text-foreground">Empreendimento:</span> Vertical, 2
+              torres, 32 pavimentos, 256 unidades de 120 e 140 m² · Complexo de usos mistos no
+              antigo Correios, Av. Paulo VI, Pituba · Salvador/BA
+            </p>
+          )}
+
           {/* Interest manual override */}
           <div className="rounded-xl border border-border p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">

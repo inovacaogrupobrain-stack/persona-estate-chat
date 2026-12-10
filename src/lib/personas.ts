@@ -35,6 +35,9 @@ import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.jpg.asset.js
 import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.jpg.asset.json";
 import filipeArrudaImg from "@/assets/persona-recife_filipe_arruda.jpg.asset.json";
 import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.jpg.asset.json";
+import carlosGusmaoImg from "@/assets/persona-salvador_pituba_carlos_gusmao.svg";
+import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.svg";
+import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.svg";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -49,7 +52,8 @@ export type PersonaContext =
   | "salvador-horto"
   | "salvador-centro"
   | "fortaleza-mm-joaocordeiro"
-  | "recife-artesano";
+  | "recife-artesano"
+  | "salvador-pituba";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -63,6 +67,7 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   "salvador-centro": "Salvador — Centro Histórico (vertical, André Guimarães)",
   "fortaleza-mm-joaocordeiro": "Fortaleza — Mota Machado (vertical, R. João Cordeiro)",
   "recife-artesano": "Recife — Artesano (lotes, Paiva)",
+  "salvador-pituba": "Salvador — Pituba / antigo Correios (vertical, Moura Dubeux)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -77,6 +82,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "salvador-centro",
   "fortaleza-mm-joaocordeiro",
   "recife-artesano",
+  "salvador-pituba",
 ];
 
 export type PersonaSummary = {
@@ -1494,6 +1500,117 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Advogado",
     tagline: "44 anos · Casa Forte · Artesano Paiva",
     bio: "Quer fugir do vuco do Recife e morar com o mar na cara. Critica trânsito e conveniência ('leve tudo pra Nárnia'), sente falta de coworking e acha a P01 dentro do previsto: interesse de médio pra alto.",
+  },
+  {
+    id: "salvador_pituba_carlos_gusmao",
+    context: "salvador-pituba",
+    name: "Carlos Eduardo Gusmão",
+    initials: "CG",
+    color: "bg-blue-800",
+    age: 44,
+    city: "Salvador/BA",
+    occupation: "Empresário do segmento de elevadores",
+    profile: "Casado, gêmeas a caminho; um gato",
+    income: "Acima de R$ 100 mil/mês",
+    priceCeiling: "Espontâneo R$ 1,2–1,5 mi; paga R$ 2,03 mi à vista",
+    preferredProduct: "140 m², de preferência com 3 suítes e sala integrada",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Imóvel próprio para a família que cresce",
+      "Segurança e tecnologia integrada",
+      "Privacidade",
+      "Localização central",
+    ],
+    mainObjections: [
+      "Lojas na frente do condomínio",
+      "Portaria única para 4 condomínios",
+      "Dois quartos dividindo banheiro na 140",
+      "Isolamento acústico",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: carlosGusmaoImg,
+    markdownPath: "/persona-md/salvador_pituba/Persona_SalvadorPituba_1_Carlos_Gusmao.md",
+    role: "Empresário de elevadores",
+    tagline: "44 anos · Caminho das Árvores · Moura Dubeux Pituba",
+    bio: "Sai do aluguel porque as gêmeas vão chegar. Dá nota 10 à localização, não gosta das lojas na frente nem da portaria única e paga R$ 2,03 mi à vista na 140 m².",
+  },
+  {
+    id: "salvador_pituba_andre_pinho",
+    context: "salvador-pituba",
+    name: "André Pinho",
+    initials: "AP",
+    color: "bg-blue-950",
+    age: 42,
+    city: "Salvador/BA",
+    occupation: "Engenheiro de software e síndico",
+    profile: "Casado; enteado de 15 anos metade do tempo",
+    income: "~R$ 60 mil fixos + R$ 20–25 mil variáveis",
+    priceCeiling: "Espontâneo R$ 16–18 mil/m² (R$ 2,24–2,52 mi); R$ 2,03 mi 'tá muito bom'",
+    preferredProduct: "140 m² com escritório, sem balão no fluxo",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Quarto extra para escritório",
+      "Condomínio de R$ 3–4 mil",
+      "Área técnica e recarga elétrica",
+      "Parcelas iguais, sem balão",
+    ],
+    mainObjections: [
+      "Sem área técnica para condensadoras",
+      "Sem recarga de carro elétrico",
+      "Balões no fluxo",
+      "Sem vaga de visitante",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: andrePinhoImg,
+    markdownPath: "/persona-md/salvador_pituba/Persona_SalvadorPituba_2_Andre_Pinho.md",
+    role: "Engenheiro de software e síndico",
+    tagline: "42 anos · Caminho das Árvores · Moura Dubeux Pituba",
+    bio: "Já namorava o terreno dos Correios. Adora a 140 m² e acha o preço bom, mas trava no balão e só vira ALTO com área técnica e recarga elétrica.",
+  },
+  {
+    id: "salvador_pituba_mariana_lordelo",
+    context: "salvador-pituba",
+    name: "Mariana Lordelo",
+    initials: "ML",
+    color: "bg-indigo-800",
+    age: 36,
+    city: "Salvador/BA",
+    occupation: "Advogada (imobiliário, consumidor, família)",
+    profile: "Casada, filho de 8 meses; pensam no segundo",
+    income: "~R$ 80 mil/mês (composição)",
+    priceCeiling: "Espontâneo R$ 1,3 mi; negocia R$ 2,03 mi pela localização",
+    preferredProduct: "140 m², 4 quartos, varanda integrada",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Perto da mãe e da sogra",
+      "Lazer para o bebê",
+      "Espaço para o segundo filho",
+      "Mensais menores",
+    ],
+    mainObjections: [
+      "Preço 'um pouquinho elevado'",
+      "Trânsito nas ruas estreitas",
+      "Muita unidade",
+      "Sem vaga de visitante",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Quais bairros de Salvador você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: marianaLordeloImg,
+    markdownPath: "/persona-md/salvador_pituba/Persona_SalvadorPituba_3_Mariana_Lordelo.md",
+    role: "Advogada",
+    tagline: "36 anos · Pituba · Moura Dubeux Pituba",
+    bio: "Composição de três entrevistadas, com base em Natália. Quer ficar perto da família, ama localização, lazer e a varanda integrada, e negocia mesmo achando o preço elevado.",
   },
 ];
 
