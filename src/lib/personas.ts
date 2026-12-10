@@ -40,10 +40,10 @@ import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.jpg.asse
 import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.jpg.asset.json";
 import sinclairMoreiraImg from "@/assets/persona-fortalezammotacilio_sinclair_moreira.jpg.asset.json";
 import mireleCasteloImg from "@/assets/persona-fortalezammotacilio_mirele_castelo.jpg.asset.json";
-import pedroValadaresImg from "@/assets/persona-vitoriaconquista_pedro_valadares.svg";
-import rosaMariaCaldeiraImg from "@/assets/persona-vitoriaconquista_rosamaria_caldeira.svg";
-import lauraMeirelesImg from "@/assets/persona-vitoriaconquista_laura_meireles.svg";
-import rodrigoSantanaImg from "@/assets/persona-vitoriaconquista_rodrigo_santana.svg";
+import pedroValadaresImg from "@/assets/persona-vitoriaconquista_pedro_valadares.jpg.asset.json";
+import rosaMariaCaldeiraImg from "@/assets/persona-vitoriaconquista_rosamaria_caldeira.jpg.asset.json";
+import lauraMeirelesImg from "@/assets/persona-vitoriaconquista_laura_meireles.jpg.asset.json";
+import rodrigoSantanaImg from "@/assets/persona-vitoriaconquista_rodrigo_santana.jpg.asset.json";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -1733,7 +1733,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Como está a sua moradia hoje, aqui e em Florianópolis?",
       "O que é um imóvel de alto padrão para você?",
     ],
-    avatar: pedroValadaresImg,
+    avatar: pedroValadaresImg.url,
     markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_1_Pedro_Valadares.md",
     role: "Médico e investidor",
     tagline: "49 anos · Conquista e Floripa · VCA Candeias",
@@ -1770,7 +1770,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Por que vocês pensam em sair da casa atual?",
       "Que região de Conquista você considera para morar?",
     ],
-    avatar: rosaMariaCaldeiraImg,
+    avatar: rosaMariaCaldeiraImg.url,
     markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_2_RosaMaria_Caldeira.md",
     role: "Ginecologista",
     tagline: "52 anos · Ibirapuera · VCA Candeias",
@@ -1807,7 +1807,7 @@ export const PERSONAS: PersonaSummary[] = [
       "O que está motivando a busca por uma casa agora?",
       "Como foram as casas que vocês já visitaram?",
     ],
-    avatar: lauraMeirelesImg,
+    avatar: lauraMeirelesImg.url,
     markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_3_Laura_Meireles.md",
     role: "Médica clínica geral",
     tagline: "36 anos · Olívia Flores · VCA Candeias",
@@ -1844,7 +1844,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Por que vocês querem sair da casa de rua?",
       "Como vocês enxergam a oferta de alto padrão em Conquista?",
     ],
-    avatar: rodrigoSantanaImg,
+    avatar: rodrigoSantanaImg.url,
     markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_4_Rodrigo_Santana.md",
     role: "Empresário (internet, pizzaria, construção)",
     tagline: "37 anos · Candeias · VCA Candeias",
