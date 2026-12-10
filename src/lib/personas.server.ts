@@ -36,6 +36,9 @@ import fortalezaMm1Prompt from "./persona-prompts/fortalezamm_1_cassiano_rolim.t
 import fortalezaMm2Prompt from "./persona-prompts/fortalezamm_2_marcoantonio_prado.txt?raw";
 import fortalezaMm3Prompt from "./persona-prompts/fortalezamm_3_rayssa_pinheiro.txt?raw";
 
+import recife1Prompt from "./persona-prompts/recife_1_filipe_arruda.txt?raw";
+import recife2Prompt from "./persona-prompts/recife_2_raniery_wanderley.txt?raw";
+
 const PROMPTS: Record<string, string> = {
   renato: renatoPrompt,
   claudia: claudiaPrompt,
@@ -72,6 +75,8 @@ const PROMPTS: Record<string, string> = {
   fortalezamm_cassiano_rolim: fortalezaMm1Prompt,
   fortalezamm_marco_prado: fortalezaMm2Prompt,
   fortalezamm_rayssa_pinheiro: fortalezaMm3Prompt,
+  recife_filipe_arruda: recife1Prompt,
+  recife_raniery_wanderley: recife2Prompt,
 };
 
 export function getSystemPrompt(personaId: string, forcedInterest?: string | null): string {

@@ -33,6 +33,8 @@ import erickTourinhoImg from "@/assets/persona-erick_tourinho.jpg";
 import cassianoRolimImg from "@/assets/persona-fortalezamm_cassiano_rolim.jpg.asset.json";
 import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.jpg.asset.json";
 import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.jpg.asset.json";
+import filipeArrudaImg from "@/assets/persona-recife_filipe_arruda.svg";
+import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.svg";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -46,7 +48,8 @@ export type PersonaContext =
   | "vitoria-mivita"
   | "salvador-horto"
   | "salvador-centro"
-  | "fortaleza-mm-joaocordeiro";
+  | "fortaleza-mm-joaocordeiro"
+  | "recife-artesano";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -59,6 +62,7 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   "salvador-horto": "Salvador — Horto Florestal (vertical, André Guimarães)",
   "salvador-centro": "Salvador — Centro Histórico (vertical, André Guimarães)",
   "fortaleza-mm-joaocordeiro": "Fortaleza — Mota Machado (vertical, R. João Cordeiro)",
+  "recife-artesano": "Recife — Artesano (lotes, Paiva)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -72,6 +76,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "salvador-horto",
   "salvador-centro",
   "fortaleza-mm-joaocordeiro",
+  "recife-artesano",
 ];
 
 export type PersonaSummary = {
@@ -1415,6 +1420,80 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Médica generalista",
     tagline: "36 anos · Meireles · Mota Machado João Cordeiro",
     bio: "Mora de aluguel na Beira-Mar e procura o primeiro imóvel do casal. Achou o lazer mais completo que o dela; a localização é ressalva, e a R$ 1,296 mi no 72 m² sem acabamento fecharia mais fácil.",
+  },
+  {
+    id: "recife_filipe_arruda",
+    context: "recife-artesano",
+    name: "Filipe Arruda",
+    initials: "FA",
+    color: "bg-cyan-700",
+    age: 33,
+    city: "Recife/PE",
+    occupation: "Advogado",
+    profile: "Casado, filha de 5 anos; planejam ampliar a família",
+    income: "R$ 80–100 mil/mês",
+    priceCeiling: "Espontâneo R$ 1 mi; limite R$ 1,2 mi no lote de 600 m²",
+    preferredProduct: "Lote central de frente 22 m, longe do lazer (1ª moradia)",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Preço total de lote mais construção",
+      "Frente larga e regra de recuo",
+      "Serviços e mercearia dentro do condomínio",
+      "Pagamento direto com a construtora",
+    ],
+    mainObjections: [
+      "P01 a P03 caros; P04 só chama atenção",
+      "Trânsito em feriado e fim de semana",
+      "Falta de mercearia e home service",
+      "Frente de 15 m apertada",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Você está buscando imóvel para moradia ou lazer?",
+      "Qual seria a localização ideal para esse imóvel?",
+    ],
+    avatar: filipeArrudaImg,
+    markdownPath: "/persona-md/recife_artesano/Persona_Recife_1_Filipe_Arruda.md",
+    role: "Advogado",
+    tagline: "33 anos · Boa Viagem · Artesano Paiva",
+    bio: "Quer trocar o apartamento por uma casa no Paiva para a família que vai crescer. Dá nota 9 à localização e gosta do bar da piscina e do wellness, mas acha caro até a P04: limite de R$ 1,2 mi.",
+  },
+  {
+    id: "recife_raniery_wanderley",
+    context: "recife-artesano",
+    name: "Raniery Wanderley",
+    initials: "RW",
+    color: "bg-cyan-900",
+    age: 44,
+    city: "Recife/PE",
+    occupation: "Advogado (criminal, migrando para recuperação judicial)",
+    profile: "Casado; filho de 23 anos estuda no exterior",
+    income: "~R$ 80 mil/mês (variável)",
+    priceCeiling: "Lote até ~R$ 2 mi; aceita a P01 (R$ 2,52 mi)",
+    preferredProduct: "Lote de 600 m² longe da praia e do clube, para morar",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Sair do vuco do Recife e morar na praia",
+      "Liberdade de construir",
+      "Coworking no condomínio",
+      "Paisagismo como critério de escolha",
+    ],
+    mainObjections: [
+      "Trânsito para chegar e sair",
+      "Paiva sem conveniência nem delivery",
+      "Falta de coworking",
+      "Casa padronizada, sem liberdade",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Você está buscando imóvel para moradia ou lazer?",
+      "Qual seria a localização ideal para esse imóvel?",
+    ],
+    avatar: ranieryWanderleyImg,
+    markdownPath: "/persona-md/recife_artesano/Persona_Recife_2_Raniery_Wanderley.md",
+    role: "Advogado",
+    tagline: "44 anos · Casa Forte · Artesano Paiva",
+    bio: "Quer fugir do vuco do Recife e morar com o mar na cara. Critica trânsito e conveniência ('leve tudo pra Nárnia'), sente falta de coworking e acha a P01 dentro do previsto: interesse de médio pra alto.",
   },
 ];
 

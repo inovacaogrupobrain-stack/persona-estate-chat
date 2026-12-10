@@ -907,6 +907,14 @@ function ChatPage() {
             </p>
           )}
 
+          {persona.context === "recife-artesano" && (
+            <p className="text-xs text-muted-foreground">
+              <span className="font-medium text-foreground">Empreendimento:</span> Artesano + Iron
+              House (Grupo Cornélio Brennand) · Condomínio de lotes, 89 lotes a partir de 600 m² ·
+              Via Parque, Paiva · Cabo de Santo Agostinho/PE
+            </p>
+          )}
+
           {/* Interest manual override */}
           <div className="rounded-xl border border-border p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">

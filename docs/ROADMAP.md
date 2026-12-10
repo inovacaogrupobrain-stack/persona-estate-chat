@@ -11,6 +11,8 @@ Legenda: ✅ concluído · 🔄 em andamento · ⏳ planejado
 
 ## Etapas Realizadas ✅
 
+- ✅ **Recife Artesano, lotes no Paiva — duas personas (2026-12-10)** — Filipe Arruda (33, Boa Viagem, 1ª moradia, MÉDIO) e Raniery Wanderley (44, Casa Forte, quer morar no Paiva, ALTO) integrados no novo contexto `recife-artesano`. Tabela P01–P04 do lote de 600 m² preservada; Raniery para na P01. Corrigidos a fala de marca mal rotulada e o "70 km" de Raniery; dados identificáveis anonimizados. Monogramas SVG provisórios até os retratos irem ao CDN. Validador próprio, tsc, lint dos trechos alterados, build e checagem HTTP passaram; teste conversacional depende de `CLAUDE_API_KEY`. Detalhes em [RECIFE_ARTESANO.md](./RECIFE_ARTESANO.md).
+
 - ✅ **Fortaleza Mota Machado, R. João Cordeiro — três personas (2026-12-10)** — Cassiano Rolim (45, plantas maiores, MÉDIO), Marco Antônio Prado (67, acima de 60, MÉDIO) e Rayssa Pinheiro (36, plantas menores, ALTO) integrados no novo contexto `fortaleza-mm-joaocordeiro`, separado de `fortaleza-bld` e `aquiraz`. Rayssa tem idade e renda ajustadas à cota. Retratos fotorrealistas publicados como `persona-<nome>.jpg.asset.json` no CDN, imports com `.url` e monogramas SVG provisórios removidos. Validador próprio, tsc, lint dos arquivos alterados, build e checagem HTTP passaram; teste conversacional depende de `CLAUDE_API_KEY`. Detalhes em [FORTALEZA_MM_JOAOCORDEIRO.md](./FORTALEZA_MM_JOAOCORDEIRO.md).
 
 - ✅ **Salvador Centro — avatares (2026-12-03)** — quatro retratos fictícios gerados e conectados às personas, substituindo monogramas. PNGs salvos diretamente em `src/assets/` por preferência explícita do solicitante. Prompts e decisão de armazenamento registrados na documentação do contexto; dados e prompts de atuação preservados.
