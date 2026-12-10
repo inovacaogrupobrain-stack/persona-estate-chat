@@ -899,6 +899,14 @@ function ChatPage() {
             </p>
           )}
 
+          {persona.context === "fortaleza-mm-joaocordeiro" && (
+            <p className="text-xs text-muted-foreground">
+              <span className="font-medium text-foreground">Empreendimento:</span> Mota Machado ·
+              Vertical, torre única, 27 pavimentos, 92 unidades · R. João Cordeiro, Meireles ·
+              Fortaleza/CE
+            </p>
+          )}
+
           {/* Interest manual override */}
           <div className="rounded-xl border border-border p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">

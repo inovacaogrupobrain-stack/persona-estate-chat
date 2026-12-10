@@ -32,6 +32,10 @@ import centro2Prompt from "./persona-prompts/salvador_centro_2_jenner_valadares.
 import centro3Prompt from "./persona-prompts/salvador_centro_3_andre_souto.txt?raw";
 import centro4Prompt from "./persona-prompts/salvador_centro_4_antonio_queiroz.txt?raw";
 
+import fortalezaMm1Prompt from "./persona-prompts/fortalezamm_1_cassiano_rolim.txt?raw";
+import fortalezaMm2Prompt from "./persona-prompts/fortalezamm_2_marcoantonio_prado.txt?raw";
+import fortalezaMm3Prompt from "./persona-prompts/fortalezamm_3_rayssa_pinheiro.txt?raw";
+
 const PROMPTS: Record<string, string> = {
   renato: renatoPrompt,
   claudia: claudiaPrompt,
@@ -65,6 +69,9 @@ const PROMPTS: Record<string, string> = {
   salvador_centro_jenner_valadares: centro2Prompt,
   salvador_centro_andre_souto: centro3Prompt,
   salvador_centro_antonio_queiroz: centro4Prompt,
+  fortalezamm_cassiano_rolim: fortalezaMm1Prompt,
+  fortalezamm_marco_prado: fortalezaMm2Prompt,
+  fortalezamm_rayssa_pinheiro: fortalezaMm3Prompt,
 };
 
 export function getSystemPrompt(personaId: string, forcedInterest?: string | null): string {
