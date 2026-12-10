@@ -40,6 +40,10 @@ import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.jpg.asse
 import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.jpg.asset.json";
 import sinclairMoreiraImg from "@/assets/persona-fortalezammotacilio_sinclair_moreira.jpg.asset.json";
 import mireleCasteloImg from "@/assets/persona-fortalezammotacilio_mirele_castelo.jpg.asset.json";
+import pedroValadaresImg from "@/assets/persona-vitoriaconquista_pedro_valadares.svg";
+import rosaMariaCaldeiraImg from "@/assets/persona-vitoriaconquista_rosamaria_caldeira.svg";
+import lauraMeirelesImg from "@/assets/persona-vitoriaconquista_laura_meireles.svg";
+import rodrigoSantanaImg from "@/assets/persona-vitoriaconquista_rodrigo_santana.svg";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -56,7 +60,8 @@ export type PersonaContext =
   | "fortaleza-mm-joaocordeiro"
   | "recife-artesano"
   | "salvador-pituba"
-  | "fortaleza-mm-otacilio";
+  | "fortaleza-mm-otacilio"
+  | "vitoriaconquista-vca";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -73,6 +78,7 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   "salvador-pituba": "Salvador — Pituba / antigo Correios (vertical, Moura Dubeux)",
   "fortaleza-mm-otacilio":
     "Fortaleza — Mota Machado (vertical, R. Otacílio Mota · Luciano Cavalcante)",
+  "vitoriaconquista-vca": "Vitória da Conquista — VCA (condomínio horizontal, Candeias)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -89,6 +95,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "recife-artesano",
   "salvador-pituba",
   "fortaleza-mm-otacilio",
+  "vitoriaconquista-vca",
 ];
 
 export type PersonaSummary = {
@@ -1694,6 +1701,154 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Empresária e criadora de conteúdo",
     tagline: "38 anos · Messejana · Mota Machado Otacílio",
     bio: "Sai do aluguel e quer ficar mais central. A planta de 2 suítes é exatamente o que procura e o preço cabe; a ressalva é a distância dos clientes e da Beira-Mar.",
+  },
+  {
+    id: "vitoriaconquista_pedro_valadares",
+    context: "vitoriaconquista-vca",
+    name: "Pedro Valadares",
+    initials: "PV",
+    color: "bg-slate-700",
+    age: 49,
+    city: "Vitória da Conquista/BA",
+    occupation: "Médico, dono de 3 clínicas",
+    profile: "Casado, duas filhas; família em Florianópolis",
+    income: "~R$ 90 mil/mês",
+    priceCeiling: "Espontâneo R$ 3,5–4,5 mi; teto R$ 4.521.000 (411 m²)",
+    preferredProduct: "411 m², 5 suítes, 2 a 3 vagas",
+    initialInterest: "BAIXO",
+    decisionCriteria: [
+      "Valor do m² versus aluguel",
+      "Exclusividade (poucas casas)",
+      "Tamanho: 350 m² ou mais",
+      "Campo, academia e área gourmet",
+    ],
+    mainObjections: [
+      "Momento de vida: família em Floripa",
+      "180 casas é muito",
+      "Mensais puxadas, quer intermediárias",
+      "Lago não serve pra nada",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Como está a sua moradia hoje, aqui e em Florianópolis?",
+      "O que é um imóvel de alto padrão para você?",
+    ],
+    avatar: pedroValadaresImg,
+    markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_1_Pedro_Valadares.md",
+    role: "Médico e investidor",
+    tagline: "49 anos · Conquista e Floripa · VCA Candeias",
+    bio: "Investidor que prefere alugar a imobilizar capital. Elogia localização, portaria e lazer, mas 180 casas pulverizam a exclusividade e, no momento de vida dele, o interesse é baixo.",
+  },
+  {
+    id: "vitoriaconquista_rosamaria_caldeira",
+    context: "vitoriaconquista-vca",
+    name: "Rosa Maria Caldeira",
+    initials: "RC",
+    color: "bg-rose-700",
+    age: 52,
+    city: "Vitória da Conquista/BA",
+    occupation: "Ginecologista e médica legista",
+    profile: "Casada, dois filhos saindo de casa; mãe idosa mora junto",
+    income: "~R$ 85 mil/mês",
+    priceCeiling: "Espontâneo ~R$ 1 mi (desatualizado); não descarta R$ 4,97 mi",
+    preferredProduct: "411 m² com quarto no térreo, 3 vagas",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Diminuir e sair do bairro afastado",
+      "Área comum para receber a família",
+      "Quarto no térreo para a mãe",
+      "Fácil acesso a trabalho e shopping",
+    ],
+    mainObjections: [
+      "Sem quarto no térreo",
+      "Parcela pesada; quer entrada maior",
+      "Falta salão ou espaço gourmet",
+      "Casas com cara de clínica",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Por que vocês pensam em sair da casa atual?",
+      "Que região de Conquista você considera para morar?",
+    ],
+    avatar: rosaMariaCaldeiraImg,
+    markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_2_RosaMaria_Caldeira.md",
+    role: "Ginecologista",
+    tagline: "52 anos · Ibirapuera · VCA Candeias",
+    bio: "Quer trocar a casa de 6 suítes por algo menor na região da Olívia Flores. Adora a área comum, precisa de quarto no térreo para a mãe e deixa os valores com o marido.",
+  },
+  {
+    id: "vitoriaconquista_laura_meireles",
+    context: "vitoriaconquista-vca",
+    name: "Laura Meireles",
+    initials: "LM",
+    color: "bg-teal-700",
+    age: 36,
+    city: "Vitória da Conquista/BA",
+    occupation: "Médica clínica geral",
+    profile: "Casada, bebê de 1 mês e enteada",
+    income: "~R$ 100 mil/mês",
+    priceCeiling: "Orçamento ~R$ 3 mi; entrada ~R$ 1,5 mi com a venda da cobertura",
+    preferredProduct: "411 m², quarto no térreo ou elevador, 3 vagas",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Espaço e lazer com o bebê",
+      "Quarto para os pais",
+      "Academia de verdade",
+      "Casa entregue com bom acabamento",
+    ],
+    mainObjections: [
+      "Sem quarto no térreo",
+      "Acabamento: casa pronta ou crua?",
+      "Falta academia e área infantil",
+      "Ponta da Olívia meio deserta",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "O que está motivando a busca por uma casa agora?",
+      "Como foram as casas que vocês já visitaram?",
+    ],
+    avatar: lauraMeirelesImg,
+    markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_3_Laura_Meireles.md",
+    role: "Médica clínica geral",
+    tagline: "36 anos · Olívia Flores · VCA Candeias",
+    bio: "Sai do apartamento com o bebê e precisa de casa em condomínio com lazer. Não trava no preço: trava no quarto do térreo para os pais e no acabamento entregue.",
+  },
+  {
+    id: "vitoriaconquista_rodrigo_santana",
+    context: "vitoriaconquista-vca",
+    name: "Rodrigo Santana",
+    initials: "RS",
+    color: "bg-indigo-700",
+    age: 37,
+    city: "Vitória da Conquista/BA",
+    occupation: "Engenheiro da computação e empresário",
+    profile: "Casado, filha de 9 meses",
+    income: "~R$ 100 mil/mês",
+    priceCeiling: "Espontâneo R$ 3–3,5 mi; R$ 3.484.800 condizente (264 m²)",
+    preferredProduct: "264 m², de preferência térrea, 4 vagas",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Condomínio com lazer e segurança",
+      "O lago",
+      "No máximo 280 m²",
+      "Juros e condição de pagamento",
+    ],
+    mainObjections: [
+      "Casa de andar, sem quarto no térreo",
+      "Qual o juro?",
+      "Falta academia",
+      "411 m² grande demais",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Por que vocês querem sair da casa de rua?",
+      "Como vocês enxergam a oferta de alto padrão em Conquista?",
+    ],
+    avatar: rodrigoSantanaImg,
+    markdownPath: "/persona-md/vitoria_conquista/Persona_VitoriaConquista_4_Rodrigo_Santana.md",
+    role: "Empresário (internet, pizzaria, construção)",
+    tagline: "37 anos · Candeias · VCA Candeias",
+    bio: "Empreendedor que constrói e vende casas e sonha com um lago. Ama o lazer e a localização, mas prefere casa térrea, quer quarto no térreo para a mãe e pergunta o juro antes de tudo.",
   },
 ];
 

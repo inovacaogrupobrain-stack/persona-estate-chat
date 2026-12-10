@@ -931,6 +931,14 @@ function ChatPage() {
             </p>
           )}
 
+          {persona.context === "vitoriaconquista-vca" && (
+            <p className="text-xs text-muted-foreground">
+              <span className="font-medium text-foreground">Empreendimento:</span> VCA · Condomínio
+              horizontal, 180 casas · Plantas de 264 m² (4 suítes) e 411 m² (5 suítes) · Av. Dário
+              Ciacci, Candeias · Vitória da Conquista/BA
+            </p>
+          )}
+
           {/* Interest manual override */}
           <div className="rounded-xl border border-border p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">

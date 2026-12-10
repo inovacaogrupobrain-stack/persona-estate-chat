@@ -45,6 +45,10 @@ import pituba3Prompt from "./persona-prompts/salvador_pituba_3_mariana_lordelo.t
 
 import otacilio1Prompt from "./persona-prompts/fortalezammotacilio_1_sinclair_moreira.txt?raw";
 import otacilio2Prompt from "./persona-prompts/fortalezammotacilio_2_mirele_castelo.txt?raw";
+import vca1Prompt from "./persona-prompts/vitoriaconquista_1_pedro_valadares.txt?raw";
+import vca2Prompt from "./persona-prompts/vitoriaconquista_2_rosamaria_caldeira.txt?raw";
+import vca3Prompt from "./persona-prompts/vitoriaconquista_3_laura_meireles.txt?raw";
+import vca4Prompt from "./persona-prompts/vitoriaconquista_4_rodrigo_santana.txt?raw";
 
 const PROMPTS: Record<string, string> = {
   renato: renatoPrompt,
@@ -89,6 +93,10 @@ const PROMPTS: Record<string, string> = {
   salvador_pituba_mariana_lordelo: pituba3Prompt,
   fortalezammotacilio_sinclair_moreira: otacilio1Prompt,
   fortalezammotacilio_mirele_castelo: otacilio2Prompt,
+  vitoriaconquista_pedro_valadares: vca1Prompt,
+  vitoriaconquista_rosamaria_caldeira: vca2Prompt,
+  vitoriaconquista_laura_meireles: vca3Prompt,
+  vitoriaconquista_rodrigo_santana: vca4Prompt,
 };
 
 export function getSystemPrompt(personaId: string, forcedInterest?: string | null): string {
