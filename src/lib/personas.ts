@@ -30,6 +30,9 @@ import nicaciaBarretoImg from "@/assets/persona-nicacia_barreto.jpg";
 import lucasPedreiraImg from "@/assets/persona-lucas_pedreira.jpg";
 import phillipVianaImg from "@/assets/persona-phillip_viana.jpg";
 import erickTourinhoImg from "@/assets/persona-erick_tourinho.jpg";
+import cassianoRolimImg from "@/assets/persona-fortalezamm_cassiano_rolim.jpg.asset.json";
+import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.jpg.asset.json";
+import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.jpg.asset.json";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -42,7 +45,8 @@ export type PersonaContext =
   | "fortaleza-bld"
   | "vitoria-mivita"
   | "salvador-horto"
-  | "salvador-centro";
+  | "salvador-centro"
+  | "fortaleza-mm-joaocordeiro";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -54,6 +58,7 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   "vitoria-mivita": "Vitória — Mivita (vertical resort living, Jardim Camburi)",
   "salvador-horto": "Salvador — Horto Florestal (vertical, André Guimarães)",
   "salvador-centro": "Salvador — Centro Histórico (vertical, André Guimarães)",
+  "fortaleza-mm-joaocordeiro": "Fortaleza — Mota Machado (vertical, R. João Cordeiro)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -66,6 +71,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "vitoria-mivita",
   "salvador-horto",
   "salvador-centro",
+  "fortaleza-mm-joaocordeiro",
 ];
 
 export type PersonaSummary = {
@@ -1298,6 +1304,117 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Empresário — serralheria e food trucks",
     tagline: "36 anos · Piatã · Salvador Centro",
     bio: "Gosta do Centro e da recuperação histórica. A piscina o faz considerar a compra, mas segurança e valorização ainda precisam ser demonstradas.",
+  },
+  {
+    id: "fortalezamm_cassiano_rolim",
+    context: "fortaleza-mm-joaocordeiro",
+    name: "Cassiano Rolim",
+    initials: "CR",
+    color: "bg-amber-800",
+    age: 45,
+    city: "Fortaleza/CE",
+    occupation: "Gerente de rede de farmácias e sócio de escritório de marcas",
+    profile: "Casado, filha de 17 anos, duas gatas",
+    income: "R$ 43–46 mil/mês (bruta, varia)",
+    priceCeiling: "~R$ 1 mi no 108 m²; recusa R$ 18–20 mil/m²",
+    preferredProduct: "Mix 72 + 97 m²; 108 m² é a planta de que mais gostou",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Localização a leste da Rui Barbosa",
+      "2 vagas com carregador privativo",
+      "Área técnica e ventilação cruzada",
+      "Serviço e apoio a funcionários no térreo",
+    ],
+    mainObjections: [
+      "Zona cinza, carnaval no Mercado dos Pinhões e trânsito de funil",
+      "Preço alto para o trecho",
+      "Acesso de pedestres direto da calçada à noite",
+      "Balões semestrais",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Fortaleza você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: cassianoRolimImg.url,
+    markdownPath: "/persona-md/fortaleza_mm/Persona_FortalezaMM_1_Cassiano_Rolim.md",
+    role: "Gerente de farmácias e sócio de escritório de marcas",
+    tagline: "45 anos · Varjota · Mota Machado João Cordeiro",
+    bio: "Mora a 2 quadras do terreno e quer virar a página depois da morte da avó da esposa. Elogia lazer, serviço e vista, mas dá nota 5 à localização e recusa as três tabelas.",
+  },
+  {
+    id: "fortalezamm_marco_prado",
+    context: "fortaleza-mm-joaocordeiro",
+    name: "Marco Antônio Prado",
+    initials: "MP",
+    color: "bg-orange-900",
+    age: 67,
+    city: "Fortaleza/CE",
+    occupation: "Aposentado do varejo; construtora de casas populares",
+    profile: "Casado, filho de 12 anos; outro filho na Austrália",
+    income: "~R$ 60 mil/mês",
+    priceCeiling: "~R$ 16 mil/m²; senta à mesa a R$ 17 mil/m² sem acabamento",
+    preferredProduct: "72 ou 97 m², recebido cru",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Preço por m² coerente com o trecho",
+      "Negociação direta com a construtora (idade)",
+      "Dimensão real dos itens de lazer",
+      "Torre única, até 4 por andar",
+    ],
+    mainObjections: [
+      "T1 20% e T2 15% acima do esperado",
+      "Financiamento limitado pela idade",
+      "Minimercado de autoatendimento",
+      "Falta de quadra",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Fortaleza você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: marcoPradoImg.url,
+    markdownPath: "/persona-md/fortaleza_mm/Persona_FortalezaMM_2_MarcoAntonio_Prado.md",
+    role: "Aposentado do varejo e construtor",
+    tagline: "67 anos · Cidade dos Funcionários · Mota Machado João Cordeiro",
+    bio: "Paulistano há 25 anos no Ceará, raciocina em R$/m². Gosta do produto e do lazer, é contra o minimercado e só negocia a partir da T3: 'entre o participante e o negociador existem dois Marcos'.",
+  },
+  {
+    id: "fortalezamm_rayssa_pinheiro",
+    context: "fortaleza-mm-joaocordeiro",
+    name: "Rayssa Pinheiro",
+    initials: "RP",
+    color: "bg-orange-700",
+    age: 36,
+    city: "Fortaleza/CE",
+    occupation: "Médica generalista (telemedicina e plantões)",
+    profile: "Casada com médico residente, sem filhos",
+    income: "~R$ 45 mil/mês (varia com plantões; perfil ajustado à cota)",
+    priceCeiling: "Espontâneo R$ 1,2 mi; fecha perto de R$ 1,3 mi no 72 m²",
+    preferredProduct: "72 m² sem acabamento, com 2 vagas (sonha com o 97 m²)",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Primeiro imóvel próprio do casal",
+      "Lazer completo",
+      "2 vagas, de preferência vendidas junto",
+      "Sala ampla e closet",
+    ],
+    mainObjections: [
+      "Mais Centro do que Meireles",
+      "Carnaval no Mercado dos Pinhões",
+      "Só 1 vaga no 72 m²",
+      "Preço acima do esperado para a área",
+    ],
+    suggestedPrompts: [
+      "Me conta um pouco de você e da sua família.",
+      "Quais bairros de Fortaleza você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: rayssaPinheiroImg.url,
+    markdownPath: "/persona-md/fortaleza_mm/Persona_FortalezaMM_3_Rayssa_Pinheiro.md",
+    role: "Médica generalista",
+    tagline: "36 anos · Meireles · Mota Machado João Cordeiro",
+    bio: "Mora de aluguel na Beira-Mar e procura o primeiro imóvel do casal. Achou o lazer mais completo que o dela; a localização é ressalva, e a R$ 1,296 mi no 72 m² sem acabamento fecharia mais fácil.",
   },
 ];
 
