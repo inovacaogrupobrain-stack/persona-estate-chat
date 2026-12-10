@@ -48,7 +48,7 @@ Decisões:
   - Metadados em `src/lib/personas.ts`: contexto, rótulo "Recife — Artesano (lotes, Paiva)" e ordem.
   - Prompts registrados em `src/lib/personas.server.ts`.
   - Bloco "Empreendimento" no chat.
-- **Avatares:** monogramas SVG provisórios em `src/assets/persona-recife_<nome>.svg`. Os retratos definitivos seguem a convenção de ponteiros CDN `.jpg.asset.json`, com upload pelo Lovable.
+- **Avatares:** retratos fictícios fotorrealistas gerados no Runway e publicados pelo Lovable como `src/assets/persona-recife_<nome>.jpg.asset.json` (imports com `.url`). Os monogramas SVG provisórios foram removidos.
 
 ## Validação
 

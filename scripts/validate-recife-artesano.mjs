@@ -124,11 +124,10 @@ try {
     assert.equal(persona.city, "Recife/PE");
     assert.equal(persona.age, age);
     assert.equal(persona.initialInterest, interest);
-    // Monograma provisório (SVG; o Vite pode inlinar como data URI) até o retrato ir ao CDN.
+    // Retrato fotorrealista servido pelo CDN via ponteiro .jpg.asset.json.
     assert.ok(
-      persona.avatar.startsWith("data:image/svg+xml") ||
-        persona.avatar.includes(`persona-${id}`) ||
-        persona.avatar.startsWith("/__l5e/assets-v1/"),
+      persona.avatar.startsWith("/__l5e/assets-v1/") &&
+        persona.avatar.includes(`persona-${id}.jpg`),
       persona.avatar.slice(0, 60),
     );
 
