@@ -38,8 +38,8 @@ import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.jpg.a
 import carlosGusmaoImg from "@/assets/persona-salvador_pituba_carlos_gusmao.jpg.asset.json";
 import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.jpg.asset.json";
 import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.jpg.asset.json";
-import sinclairMoreiraImg from "@/assets/persona-fortalezammotacilio_sinclair_moreira.svg";
-import mireleCasteloImg from "@/assets/persona-fortalezammotacilio_mirele_castelo.svg";
+import sinclairMoreiraImg from "@/assets/persona-fortalezammotacilio_sinclair_moreira.jpg.asset.json";
+import mireleCasteloImg from "@/assets/persona-fortalezammotacilio_mirele_castelo.jpg.asset.json";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -1650,7 +1650,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Fortaleza você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: sinclairMoreiraImg,
+    avatar: sinclairMoreiraImg.url,
     markdownPath:
       "/persona-md/fortaleza_mm_otacilio/Persona_FortalezaMMOtacilio_1_Sinclair_Moreira.md",
     role: "Corretor de seguros",
@@ -1688,7 +1688,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Fortaleza você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: mireleCasteloImg,
+    avatar: mireleCasteloImg.url,
     markdownPath:
       "/persona-md/fortaleza_mm_otacilio/Persona_FortalezaMMOtacilio_2_Mirele_Castelo.md",
     role: "Empresária e criadora de conteúdo",

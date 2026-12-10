@@ -36,7 +36,7 @@ As duas cobrem as duas plantas e duas posturas de preço opostas.
   - Prompts registrados em `src/lib/personas.server.ts`.
   - Bloco "Empreendimento" no chat.
 - **Galeria e histórico:** a galeria agrupa por contexto, e o histórico é guardado por ID de persona, então cada persona abre uma conversa separada.
-- **Avatares:** monogramas SVG provisórios (SM e MC) até os retratos irem para o CDN.
+- **Avatares:** retratos fotorrealistas no CDN, com ponteiros `src/assets/persona-fortalezammotacilio_<nome>.jpg.asset.json`.
 
 ## Validação
 
