@@ -127,10 +127,10 @@ try {
     assert.equal(persona.city, "Fortaleza/CE");
     assert.equal(persona.age, age);
     assert.equal(persona.initialInterest, interest);
-    // SVG pequeno vira data URI no Vite; arquivo grande vira URL com o nome.
+    // Retrato fotorrealista servido pelo CDN via ponteiro .jpg.asset.json.
     assert.ok(
-      persona.avatar.includes(`persona-${id}.svg`) ||
-        persona.avatar.startsWith("data:image/svg+xml"),
+      persona.avatar.startsWith("/__l5e/assets-v1/") &&
+        persona.avatar.includes(`persona-${id}.jpg`),
       persona.avatar.slice(0, 60),
     );
 
@@ -165,9 +165,6 @@ try {
     assert.doesNotMatch(prompt, /mais por menos|outras entrevistas/);
     assert.doesNotMatch(prompt, /fortaleza-bld|Praia do Futuro II|Porto das Dunas|Marquise, Porto/);
     assert.match(getSystemPrompt(id, "BAIXO"), /nível de interesse deve ser BAIXO/);
-
-    const svg = await readFile(`${root}src/assets/persona-${id}.svg`, "utf8");
-    assert.match(svg, new RegExp(`>${persona.initials}</text>`));
   }
 
   const rayssa = (

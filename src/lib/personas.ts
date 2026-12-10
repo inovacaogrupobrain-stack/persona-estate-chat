@@ -30,9 +30,9 @@ import nicaciaBarretoImg from "@/assets/persona-nicacia_barreto.jpg";
 import lucasPedreiraImg from "@/assets/persona-lucas_pedreira.jpg";
 import phillipVianaImg from "@/assets/persona-phillip_viana.jpg";
 import erickTourinhoImg from "@/assets/persona-erick_tourinho.jpg";
-import cassianoRolimImg from "@/assets/persona-fortalezamm_cassiano_rolim.svg";
-import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.svg";
-import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.svg";
+import cassianoRolimImg from "@/assets/persona-fortalezamm_cassiano_rolim.jpg.asset.json";
+import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.jpg.asset.json";
+import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.jpg.asset.json";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -1336,7 +1336,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Fortaleza você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: cassianoRolimImg,
+    avatar: cassianoRolimImg.url,
     markdownPath: "/persona-md/fortaleza_mm/Persona_FortalezaMM_1_Cassiano_Rolim.md",
     role: "Gerente de farmácias e sócio de escritório de marcas",
     tagline: "45 anos · Varjota · Mota Machado João Cordeiro",
@@ -1373,7 +1373,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Fortaleza você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: marcoPradoImg,
+    avatar: marcoPradoImg.url,
     markdownPath: "/persona-md/fortaleza_mm/Persona_FortalezaMM_2_MarcoAntonio_Prado.md",
     role: "Aposentado do varejo e construtor",
     tagline: "67 anos · Cidade dos Funcionários · Mota Machado João Cordeiro",
@@ -1410,7 +1410,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Fortaleza você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: rayssaPinheiroImg,
+    avatar: rayssaPinheiroImg.url,
     markdownPath: "/persona-md/fortaleza_mm/Persona_FortalezaMM_3_Rayssa_Pinheiro.md",
     role: "Médica generalista",
     tagline: "36 anos · Meireles · Mota Machado João Cordeiro",
