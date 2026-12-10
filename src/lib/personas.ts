@@ -38,6 +38,8 @@ import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.jpg.a
 import carlosGusmaoImg from "@/assets/persona-salvador_pituba_carlos_gusmao.jpg.asset.json";
 import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.jpg.asset.json";
 import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.jpg.asset.json";
+import sinclairMoreiraImg from "@/assets/persona-fortalezammotacilio_sinclair_moreira.svg";
+import mireleCasteloImg from "@/assets/persona-fortalezammotacilio_mirele_castelo.svg";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -53,7 +55,8 @@ export type PersonaContext =
   | "salvador-centro"
   | "fortaleza-mm-joaocordeiro"
   | "recife-artesano"
-  | "salvador-pituba";
+  | "salvador-pituba"
+  | "fortaleza-mm-otacilio";
 
 export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   plaenge: "PLAENGE — Gov. Celso Ramos/SC",
@@ -68,6 +71,8 @@ export const CONTEXT_LABELS: Record<PersonaContext, string> = {
   "fortaleza-mm-joaocordeiro": "Fortaleza — Mota Machado (vertical, R. João Cordeiro)",
   "recife-artesano": "Recife — Artesano (lotes, Paiva)",
   "salvador-pituba": "Salvador — Pituba / antigo Correios (vertical, Moura Dubeux)",
+  "fortaleza-mm-otacilio":
+    "Fortaleza — Mota Machado (vertical, R. Otacílio Mota · Luciano Cavalcante)",
 };
 
 export const CONTEXT_ORDER: PersonaContext[] = [
@@ -83,6 +88,7 @@ export const CONTEXT_ORDER: PersonaContext[] = [
   "fortaleza-mm-joaocordeiro",
   "recife-artesano",
   "salvador-pituba",
+  "fortaleza-mm-otacilio",
 ];
 
 export type PersonaSummary = {
@@ -1611,6 +1617,83 @@ export const PERSONAS: PersonaSummary[] = [
     role: "Advogada",
     tagline: "36 anos · Pituba · Moura Dubeux Pituba",
     bio: "Composição de três entrevistadas, com base em Natália. Quer ficar perto da família, ama localização, lazer e a varanda integrada, e negocia mesmo achando o preço elevado.",
+  },
+  {
+    id: "fortalezammotacilio_sinclair_moreira",
+    context: "fortaleza-mm-otacilio",
+    name: "Sinclair Moreira",
+    initials: "SM",
+    color: "bg-amber-800",
+    age: 61,
+    city: "Fortaleza/CE",
+    occupation: "Corretor de seguros",
+    profile: "Casado, 2 filhos (17 e 24), moram os quatro",
+    income: "~R$ 32 mil/mês (varia; idade ajustada para a cota 60+)",
+    priceCeiling:
+      "Espontâneo ~R$ 1 mi, 'um pouquinho mais'; conversa a R$ 1,112 mi com mensais diluídas",
+    preferredProduct: "69,5 m², 2 suítes + 1 dorm, 2 vagas",
+    initialInterest: "MÉDIO",
+    decisionCriteria: [
+      "Lazer para o filho adolescente",
+      "Imóvel que não desvalorize",
+      "Academia no prédio",
+      "Pagar o máximo durante a obra",
+    ],
+    mainObjections: [
+      "Preço acima de ~R$ 1,1 mi",
+      "Região não é Aldeota/Meireles",
+      "Falta de quadra",
+      "Mensais salgadas",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Quais bairros de Fortaleza você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: sinclairMoreiraImg,
+    markdownPath:
+      "/persona-md/fortaleza_mm_otacilio/Persona_FortalezaMMOtacilio_1_Sinclair_Moreira.md",
+    role: "Corretor de seguros",
+    tagline: "61 anos · Guararapes · Mota Machado Otacílio",
+    bio: "Mora praticamente ao lado do terreno. Gosta do produto e da planta de 3 quartos, mas a região não é o upgrade que buscava e o teto fica perto de R$ 1 milhão.",
+  },
+  {
+    id: "fortalezammotacilio_mirele_castelo",
+    context: "fortaleza-mm-otacilio",
+    name: "Mirele Castelo",
+    initials: "MC",
+    color: "bg-pink-700",
+    age: 38,
+    city: "Fortaleza/CE",
+    occupation: "Empresária de publicidade, criadora de conteúdo",
+    profile: "Casada, sem filhos, uma gata",
+    income: "~R$ 35 mil/mês",
+    priceCeiling: "Espontâneo R$ 900–950 mil, máximo R$ 1 mi; fecha a R$ 883 mil",
+    preferredProduct: "55,2 m², 2 suítes, 1 vaga (carro e moto)",
+    initialInterest: "ALTO",
+    decisionCriteria: [
+      "Sair do aluguel",
+      "Suíte + banheiro social",
+      "Varanda e cozinha integrada",
+      "Academia e salão de festas",
+    ],
+    mainObjections: [
+      "Não é tão central",
+      "Falta minimercado",
+      "Vaga precisa caber carro e moto",
+      "204 unidades",
+    ],
+    suggestedPrompts: [
+      "Me fala um pouco de você e da sua família.",
+      "Quais bairros de Fortaleza você considera para morar?",
+      "O que está motivando a busca por um novo apartamento?",
+    ],
+    avatar: mireleCasteloImg,
+    markdownPath:
+      "/persona-md/fortaleza_mm_otacilio/Persona_FortalezaMMOtacilio_2_Mirele_Castelo.md",
+    role: "Empresária e criadora de conteúdo",
+    tagline: "38 anos · Messejana · Mota Machado Otacílio",
+    bio: "Sai do aluguel e quer ficar mais central. A planta de 2 suítes é exatamente o que procura e o preço cabe; a ressalva é a distância dos clientes e da Beira-Mar.",
   },
 ];
 

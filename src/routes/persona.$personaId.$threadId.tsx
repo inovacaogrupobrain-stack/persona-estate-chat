@@ -923,6 +923,14 @@ function ChatPage() {
             </p>
           )}
 
+          {persona.context === "fortaleza-mm-otacilio" && (
+            <p className="text-xs text-muted-foreground">
+              <span className="font-medium text-foreground">Empreendimento:</span> Mota Machado ·
+              Vertical, 2 torres, 17 pavimentos, 204 unidades de 55,2 e 69,5 m² · R. Otacílio Mota,
+              Luciano Cavalcante · Fortaleza/CE
+            </p>
+          )}
+
           {/* Interest manual override */}
           <div className="rounded-xl border border-border p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
