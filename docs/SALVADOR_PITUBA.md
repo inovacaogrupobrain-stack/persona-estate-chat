@@ -57,7 +57,7 @@ Decisões:
   - Prompts registrados em `src/lib/personas.server.ts`.
   - Bloco "Empreendimento" no chat.
 - **Galeria e histórico:** a galeria agrupa por contexto, e o histórico é guardado por ID de persona. Por isso, trocar de persona ou de contexto (inclusive entre os três de Salvador) abre uma conversa separada.
-- **Avatares:** monogramas SVG provisórios em `src/assets/persona-salvador_pituba_<nome>.svg`.
+- **Avatares:** retratos fotorrealistas no CDN, via ponteiros `src/assets/persona-salvador_pituba_<nome>.jpg.asset.json`.
 
 ## Validação
 

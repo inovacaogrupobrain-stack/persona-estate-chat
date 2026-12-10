@@ -35,9 +35,9 @@ import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.jpg.asset.js
 import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.jpg.asset.json";
 import filipeArrudaImg from "@/assets/persona-recife_filipe_arruda.jpg.asset.json";
 import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.jpg.asset.json";
-import carlosGusmaoImg from "@/assets/persona-salvador_pituba_carlos_gusmao.svg";
-import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.svg";
-import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.svg";
+import carlosGusmaoImg from "@/assets/persona-salvador_pituba_carlos_gusmao.jpg.asset.json";
+import andrePinhoImg from "@/assets/persona-salvador_pituba_andre_pinho.jpg.asset.json";
+import marianaLordeloImg from "@/assets/persona-salvador_pituba_mariana_lordelo.jpg.asset.json";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -1532,7 +1532,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: carlosGusmaoImg,
+    avatar: carlosGusmaoImg.url,
     markdownPath: "/persona-md/salvador_pituba/Persona_SalvadorPituba_1_Carlos_Gusmao.md",
     role: "Empresário de elevadores",
     tagline: "44 anos · Caminho das Árvores · Moura Dubeux Pituba",
@@ -1569,7 +1569,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: andrePinhoImg,
+    avatar: andrePinhoImg.url,
     markdownPath: "/persona-md/salvador_pituba/Persona_SalvadorPituba_2_Andre_Pinho.md",
     role: "Engenheiro de software e síndico",
     tagline: "42 anos · Caminho das Árvores · Moura Dubeux Pituba",
@@ -1606,7 +1606,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Quais bairros de Salvador você considera para morar?",
       "O que está motivando a busca por um novo apartamento?",
     ],
-    avatar: marianaLordeloImg,
+    avatar: marianaLordeloImg.url,
     markdownPath: "/persona-md/salvador_pituba/Persona_SalvadorPituba_3_Mariana_Lordelo.md",
     role: "Advogada",
     tagline: "36 anos · Pituba · Moura Dubeux Pituba",
