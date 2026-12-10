@@ -33,8 +33,8 @@ import erickTourinhoImg from "@/assets/persona-erick_tourinho.jpg";
 import cassianoRolimImg from "@/assets/persona-fortalezamm_cassiano_rolim.jpg.asset.json";
 import marcoPradoImg from "@/assets/persona-fortalezamm_marco_prado.jpg.asset.json";
 import rayssaPinheiroImg from "@/assets/persona-fortalezamm_rayssa_pinheiro.jpg.asset.json";
-import filipeArrudaImg from "@/assets/persona-recife_filipe_arruda.svg";
-import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.svg";
+import filipeArrudaImg from "@/assets/persona-recife_filipe_arruda.jpg.asset.json";
+import ranieryWanderleyImg from "@/assets/persona-recife_raniery_wanderley.jpg.asset.json";
 
 export type InterestLevel = "ALTO" | "MÉDIO" | "BAIXO";
 
@@ -1452,7 +1452,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Você está buscando imóvel para moradia ou lazer?",
       "Qual seria a localização ideal para esse imóvel?",
     ],
-    avatar: filipeArrudaImg,
+    avatar: filipeArrudaImg.url,
     markdownPath: "/persona-md/recife_artesano/Persona_Recife_1_Filipe_Arruda.md",
     role: "Advogado",
     tagline: "33 anos · Boa Viagem · Artesano Paiva",
@@ -1489,7 +1489,7 @@ export const PERSONAS: PersonaSummary[] = [
       "Você está buscando imóvel para moradia ou lazer?",
       "Qual seria a localização ideal para esse imóvel?",
     ],
-    avatar: ranieryWanderleyImg,
+    avatar: ranieryWanderleyImg.url,
     markdownPath: "/persona-md/recife_artesano/Persona_Recife_2_Raniery_Wanderley.md",
     role: "Advogado",
     tagline: "44 anos · Casa Forte · Artesano Paiva",
